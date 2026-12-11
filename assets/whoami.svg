@@ -146,7 +146,7 @@
         <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="0.1s" repeatCount="indefinite"/>
       </circle>
       <text x="408" y="64" fill="#8b949e" font-family="monospace" font-size="10.5">current streak</text>
-      <text x="408" y="90" fill="#39d353" font-family="monospace" font-size="21" font-weight="bold">0d</text>
+      <text x="408" y="90" fill="#39d353" font-family="monospace" font-size="21" font-weight="bold">1d</text>
       <text x="408" y="106" fill="#6e7681" font-family="monospace" font-size="9.5">active coding run</text>
     </g>
   
@@ -176,7 +176,7 @@
         <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="0.3s" repeatCount="indefinite"/>
       </circle>
       <text x="692" y="64" fill="#8b949e" font-family="monospace" font-size="10.5">contributions</text>
-      <text x="692" y="90" fill="#39d353" font-family="monospace" font-size="21" font-weight="bold">703</text>
+      <text x="692" y="90" fill="#39d353" font-family="monospace" font-size="21" font-weight="bold">705</text>
       <text x="692" y="106" fill="#6e7681" font-family="monospace" font-size="9.5">last 365 days</text>
     </g>
   
@@ -192,7 +192,7 @@
         <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" begin="0.4s" repeatCount="indefinite"/>
       </circle>
       <text x="408" y="146" fill="#8b949e" font-family="monospace" font-size="10.5">active days</text>
-      <text x="408" y="172" fill="#bc8cff" font-family="monospace" font-size="21" font-weight="bold">178</text>
+      <text x="408" y="172" fill="#bc8cff" font-family="monospace" font-size="21" font-weight="bold">179</text>
       <text x="408" y="188" fill="#6e7681" font-family="monospace" font-size="9.5">days committed</text>
     </g>
   
@@ -325,7 +325,7 @@
       <text x="752" y="408" fill="#8b949e" font-family="monospace" font-size="9.5" text-anchor="middle">Nov</text>
     
       <rect class="bar" style="animation-delay:0.78s" x="775" y="384" width="20" height="6" rx="3" fill="url(#barGrad)"/>
-      <text class="fade-up" style="animation-delay:1.01s" x="785" y="378" fill="#7ee787" font-family="monospace" font-size="8.5" font-weight="bold" text-anchor="middle">6</text>
+      <text class="fade-up" style="animation-delay:1.01s" x="785" y="378" fill="#7ee787" font-family="monospace" font-size="8.5" font-weight="bold" text-anchor="middle">8</text>
       <circle cx="785" cy="384" r="2.8" fill="#58a6ff" class="fade-up" style="animation-delay:1.06s">
         
       </circle>
